@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@source "../data";
+
+@font-face {
+  font-family: "Alata";
+  src: url("../assets/fonts/Alata-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Zain";
+  src: url("../assets/fonts/Zain-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-accent-navy: #1c3c63;
+  --color-vanilla: #f8f4e1;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Alata", Arial, Helvetica, sans-serif;
+}
+
+.font-zain {
+  font-family: "Zain", sans-serif;
+  font-weight: 700;
+}

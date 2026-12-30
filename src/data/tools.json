@@ -1,0 +1,44 @@
+[
+  {
+    "id": "excel",
+    "name": "Excel",
+    "description": "Application for analyzing data",
+    "url": "https://www.microsoft.com/id-id/microsoft-365/excel",
+    "icon": "/images/tools/excel.png"
+  },
+  {
+    "id": "jupyter",
+    "name": "Jupyter",
+    "description": "Application for data visualization",
+    "url": "https://jupyter.org/",
+    "icon": "/images/tools/jupyter.png"
+  },
+  {
+    "id": "tensorflow",
+    "name": "TensorFlow",
+    "description": "Application for machine learning",
+    "url": "https://www.tensorflow.org/",
+    "icon": "/images/tools/tensor.png"
+  },
+  {
+    "id": "vscode",
+    "name": "VS Code",
+    "description": "Code editor application",
+    "url": "https://code.visualstudio.com/",
+    "icon": "/images/tools/vscode.png"
+  },
+  {
+    "id": "tableau",
+    "name": "Tableau",
+    "description": "Application for data visualization",
+    "url": "https://www.tableau.com/",
+    "icon": "/images/tools/tableau.png"
+  },
+  {
+    "id": "vite",
+    "name": "Vite JS",
+    "description": "Application for building websites",
+    "url": "https://vite.dev/",
+    "icon": "/images/tools/vite.svg"
+  }
+]

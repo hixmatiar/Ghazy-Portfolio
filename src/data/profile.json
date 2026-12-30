@@ -1,0 +1,76 @@
+{
+  "name": "Muhammad Ghazy Hikmatiar",
+  "email": "hikmatiarghazy@gmail.com",
+  "location": "Surakarta, Indonesia",
+  "hero": {
+    "greeting": "Hello, I'm Ghazy",
+    "role": "Big Data & Front-end Developer",
+    "intro": "I'm a programmer focusing on big data and front-end developer. I process and visualize it to get the best solution and decision for your idea. I can help you create a website and mobile application to show your idea to the world.",
+    "image": "/images/brand/profile.png",
+    "imageAlt": "Muhammad Ghazy Hikmatiar"
+  },
+  "sections": {
+    "developIdeas": "Let's develop your ideas",
+    "latestProjects": "My latest projects",
+    "myTools": "My tools"
+  },
+  "labels": {
+    "overview": "Overview",
+    "timeline": "Timeline",
+    "creator": "Creator",
+    "install": "Install",
+    "source": "Source",
+    "backHome": "Back to home?",
+    "emailCopied": "Email Copied"
+  },
+  "socials": [
+    {
+      "name": "YouTube",
+      "icon": "YoutubeLogo",
+      "url": "https://youtube.com/@ghazyhikmatiar?si=mBRf7QuSpLhnYn4q"
+    },
+    {
+      "name": "Instagram",
+      "icon": "InstagramLogo",
+      "url": "https://www.instagram.com/ghazyhix_?igsh=dDhmbjkxMGJsa2Jw"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "LinkedinLogo",
+      "url": "https://www.linkedin.com/in/m-ghazy-hikmatiar-ba51bb349?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+    },
+    {
+      "name": "GitHub",
+      "icon": "GithubLogo",
+      "url": "https://github.com/hixmatiar"
+    }
+  ],
+  "footer": {
+    "title": "Let's make your idea come true",
+    "subtitle": "I'm ready to realize your ideas",
+    "ctaLabel": "Let's talk",
+    "ctaUrl": "https://wa.me/628170050337",
+    "name": "M. Ghazy Hikmatiar",
+    "logo": "/images/brand/logo.png",
+    "logoAlt": "Logo Ghazy",
+    "tagline": "Personal portfolio"
+  },
+  "mock": {
+    "phoneTimeCard": "16.04",
+    "phoneTimeDetail": "20.31",
+    "jupyter": {
+      "label": "Jupyter",
+      "code": "> import numpy as np",
+      "icon": "/images/tools/jupyter.png",
+      "iconAlt": "Logo Jupyter"
+    },
+    "tableau": {
+      "label": "Tableau",
+      "icon": "/images/tools/tableau.png",
+      "iconAlt": "Logo Tableau"
+    },
+    "browser": {
+      "title": "Google"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "slug": "sabuk",
+    "title": "Sabuk",
+    "category": "Mobile App",
+    "tagline": "Traffic Awareness Raising Application",
+    "accent": {
+      "header": "from-rose-300",
+      "title": "text-accent-navy",
+      "carousel": "from-rose-400 to-rose-300",
+      "button": "bg-accent-navy border-accent-navy text-vanilla"
+    },
+    "preview": {
+      "type": "phoneImage",
+      "image": "/images/sabuk/home.jpg"
+    },
+    "hero": {
+      "type": "phone",
+      "image": "/images/sabuk/home.jpg"
+    },
+    "timeline": "2024",
+    "creator": {
+      "name": "Muhammad Ghazy Hikmatiar",
+      "avatar": "/images/brand/profile.png"
+    },
+    "overview": [
+      "Traffic accident cases in Indonesia are increasing every year. There are three main factors that cause traffic accidents, namely humans, the environment, and vehicles. Accident factors in Indonesia are dominated by humans, this is supported by data from the Indonesian police, they say that accidents are based on a lack of public awareness of traffic safety. Many humans are less concerned about traffic safety by not obeying traffic rules.",
+      "SABUK is a mobile application as a medium to increase knowledge, understanding and awareness related to integrated traffic safety and fundamentally change the lifestyle of reliable and sustainable traffic safety to reduce the occurrence of traffic accidents.",
+      "The tools I use in making the SABUK application:"
+    ],
+    "tools": [
+      { "name": "Ionic", "icon": "/images/tools/ionic.svg" },
+      { "name": "Angular", "icon": "/images/tools/angular.svg" },
+      { "name": "Google Firebase", "icon": "/images/tools/firebase.svg" },
+      { "name": "Figma", "icon": "/images/tools/figma.svg" }
+    ],
+    "platformNote": "Now you can only use the app on Android",
+    "links": {
+      "install": "https://bit.ly/3YQ1yBZ?r=qr",
+      "source": "https://github.com/hixmatiar/sabuk/releases/tag/1.0"
+    },
+    "gallery": [
+      { "src": "/images/sabuk/jalan.jpg", "alt": "Layar jalan" },
+      { "src": "/images/sabuk/lapor.jpg", "alt": "Layar lapor" },
+      { "src": "/images/sabuk/info.jpg", "alt": "Layar informasi" }
+    ],
+    "video": null
+  }
+]

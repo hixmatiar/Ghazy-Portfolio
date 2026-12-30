@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "scientist",
+    "title": "Data Scientist",
+    "icon": "Database",
+    "homeTagline": "Build the best decision for your ideas",
+    "accent": {
+      "header": "from-sky-300",
+      "title": "text-accent-navy",
+      "homeCard": "bg-sky-300",
+      "carousel": "from-teal-400 to-teal-300"
+    },
+    "carousel": {
+      "badge": "Visualization",
+      "tagline": "Find the best solution for your problem",
+      "preview": "jupyter"
+    },
+    "hero": {
+      "type": "jupyter"
+    },
+    "overview": [
+      "Data Science is a multidisciplinary field that combines scientific methods, processes, algorithms, and systems to extract knowledge and insights from data in various forms, simply put, data science is a method for making better decisions based on data. With data science we can create predictive models that can predict future outcomes based on data, in addition with data science we can develop systems that can learn from data and make decisions automatically such as machine learning and deep learning. In the process there are several stages, namely data collection, data cleaning, data exploration, data modeling, and data visualization.",
+      "The application of data science brings many benefits in various fields, including economics, health, technology, government, and manufacturing. With the many benefits of data science in various fields, I am here to help you make the best decisions for your ideas efficiently and structured. Let's collaborate together."
+    ],
+    "gallery": [
+      { "src": "/images/gallery/jupy1.png", "alt": "Notebook Jupyter" },
+      { "src": "/images/gallery/jupy2.jpg", "alt": "Visualisasi data Jupyter" }
+    ],
+    "video": null
+  },
+  {
+    "slug": "analyst",
+    "title": "Data Analyst",
+    "icon": "ChartBar",
+    "homeTagline": "Find the best solution for your problem",
+    "accent": {
+      "header": "from-fuchsia-300",
+      "title": "text-accent-navy",
+      "homeCard": "bg-fuchsia-300",
+      "carousel": "from-sky-400 to-sky-300"
+    },
+    "carousel": {
+      "badge": "Visualization",
+      "tagline": "Build the best decision for your ideas",
+      "preview": "tableau"
+    },
+    "hero": {
+      "type": "tableau"
+    },
+    "overview": [
+      "Data Analysis is a broad and interdisciplinary discipline that focuses on the process of inspecting, cleaning, transforming, and modeling data with the aim of finding the right solution in solving a problem. Data analysis provides methodological frameworks and principles that are needed effectively. With data analysis we can turn raw data into meaningful insights, reveal hidden patterns to find the best solution, therefore we can better manage risks in the future.",
+      "The application of data analytics brings many benefits in various fields, namely business, health, education, manufacturing, government, and public policy. With data analysts, problems can be solved more quickly and efficiently, which can improve your business performance for the better. Let's collaborate together."
+    ],
+    "gallery": [
+      { "src": "/images/gallery/xcel.png", "alt": "Lembar kerja Excel" },
+      { "src": "/images/gallery/tab.png", "alt": "Dasbor Tableau" }
+    ],
+    "video": null
+  },
+  {
+    "slug": "developer",
+    "title": "Front-end Developer",
+    "icon": "Browsers",
+    "homeTagline": "Applications and Website to develop your ideas",
+    "accent": {
+      "header": "from-teal-300",
+      "title": "text-accent-navy",
+      "homeCard": "bg-teal-300"
+    },
+    "hero": {
+      "type": "browserSearch"
+    },
+    "overview": [
+      "Front-end Developer is a professional responsible for building and implementing the part of an application or website that users can see and interact with. Front-end developers aim to create a positive user experience and an attractive and functional interface. The existence of front-end developers provides many benefits, the main one being branding and professional image by reflecting a positive image of the company or brand.",
+      "The application of front-end developers brings many benefits in various fields that involve digital interaction with users, such as information technology and startups, E-commerce, finance, education, health, tourism, graphic design, and game development. In this digital era I am ready to realize, design, and build these experiences for you, let's collaborate together."
+    ],
+    "gallery": [
+      { "src": "/images/gallery/code.png", "alt": "Editor kode" },
+      { "src": "/images/gallery/terminal.png", "alt": "Terminal" }
+    ],
+    "video": null
+  }
+]

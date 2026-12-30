@@ -1,0 +1,10 @@
+node_modules/
+dist/
+legacy/
+package-lock.json
+.omo/
+test-results/
+playwright-report/
+blob-report/
+.DS_Store
+*.local

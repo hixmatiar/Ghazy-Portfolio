@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { ScrollFloat } from "@/components/animations/ScrollFloat";
 import { ScrollReveal } from "@/components/animations/ScrollReveal";
 import { cn } from "@/lib/utils";
@@ -9,9 +10,16 @@ interface OverviewProps {
   label: string;
   titleClassName: string;
   paragraphs: readonly string[];
+  children?: ReactNode;
 }
 
-export function Overview({ variant, label, titleClassName, paragraphs }: OverviewProps) {
+export function Overview({
+  variant,
+  label,
+  titleClassName,
+  paragraphs,
+  children,
+}: OverviewProps) {
   return (
     <>
       <div
@@ -48,6 +56,7 @@ export function Overview({ variant, label, titleClassName, paragraphs }: Overvie
             >
               {paragraph}
             </ScrollReveal>
+            {index === paragraphs.length - 1 ? children : null}
           </div>
         ))}
       </div>

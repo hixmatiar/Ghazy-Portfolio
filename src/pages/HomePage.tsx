@@ -119,13 +119,13 @@ export default function HomePage() {
         </div>
         <div
           className={cn(
-            "font-zain w-full 2xl:w-10/14 h-fit text-accent-navy px-6 text-center 2xl:text-left pt-12 2xl:pt-0",
+            "font-zain w-full 2xl:w-10/14 h-fit text-accent-navy px-6 text-center 2xl:text-left pt-16 2xl:pt-8",
           )}
         >
-          <h1 className="text-[3em] md:text-[5em] lg:text-[7em] xl:text-[8em] 2xl:text-[9em] mt-[-42px] xl:ml-[-10px]">
+          <h1 className="text-[2.6em] md:text-[5em] lg:text-[6.5em] xl:text-[8.2em] mt-[-42px] xl:ml-[-10px]">
             <SplitText text={profile.hero.greeting} {...SPLIT_TEXT_PROPS} />
           </h1>
-          <h1 className="text-[1.2em] md:text-[2em] lg:text-[2.5em] xl:text-[3em] 2xl:text-6xl mt-[-40px] md:mt-[-78px] lg:mt-[-106px] xl:mt-[-130px] 2xl:mt-[-110px]">
+          <h1 className="text-[1.2em] md:text-[2em] lg:text-[2.5em] xl:text-[3em] 2xl:text-6xl mt-[-30px] md:mt-[-68px] lg:mt-[-76px] xl:mt-[-90px]">
             <SplitText text={profile.hero.role} {...SPLIT_TEXT_PROPS} />
           </h1>
           <div className="flex justify-center 2xl:justify-start">

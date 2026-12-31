@@ -125,14 +125,14 @@ export function Card(props: CardProps) {
                     <IconComponent key={iconName} className="md:w-8 md:h-8 w-6 h-6" />
                   ) : null;
                 })}
-                <span className="text-[1.2em] md:text-[2em] mb-1">{props.title}</span>
+                <span className="text-[1.2em] md:text-[1.5em] mb-1">{props.title}</span>
               </div>
               <div className="w-full h-full bg-vanilla">
                 <div className={cn("w-full h-full rounded-tl-3xl", props.colorClassName)}></div>
               </div>
             </div>
             <div className={cn("w-full h-full pl-14 pt-3 rounded-tl-3xl", props.colorClassName)}>
-              <h1 className="font-zain md:text-[1.8em]">{props.homeTagline}</h1>
+              <h1 className="font-zain md:text-[1.3em]">{props.homeTagline}</h1>
               {props.preview.type === "jupyter" ? (
                 <JupyterPreview
                   icon={props.preview.icon}

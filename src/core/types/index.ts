@@ -116,6 +116,8 @@ export interface ProfileLabels {
   source: string;
   backHome: string;
   emailCopied: string;
+  loading: string;
+  scrollTop: string;
 }
 
 export interface SocialLink {

@@ -21,7 +21,9 @@
     "install": "Install",
     "source": "Source",
     "backHome": "Back to home?",
-    "emailCopied": "Email Copied"
+    "emailCopied": "Email Copied",
+    "loading": "Loading",
+    "scrollTop": "Scroll to top"
   },
   "socials": [
     {

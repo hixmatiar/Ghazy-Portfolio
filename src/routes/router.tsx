@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from "react";
+import { lazy, Suspense, useLayoutEffect } from "react";
 import { createBrowserRouter, Navigate, Outlet, useLocation } from "react-router";
 import { PageLoading } from "@/components/atoms/PageLoading";
 import { ScrollToTop } from "@/components/atoms/ScrollToTop";
@@ -12,7 +12,11 @@ function RootLayout() {
   const { pathname } = useLocation();
   const profile = profileRepository.get();
 
-  useEffect(() => {
+  // Scroll before route animations mount. Resetting in useEffect lets GSAP
+  // ScrollTriggers initialize while the previous page's scrollY is still set;
+  // `once: true` triggers can then kill themselves mid-refresh and corrupt the
+  // trigger list.
+  useLayoutEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
   }, [pathname]);
 

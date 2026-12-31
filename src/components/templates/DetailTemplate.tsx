@@ -161,7 +161,7 @@ function ProjectDetail({ project, profile }: { project: Project; profile: Profil
                   <button
                     type="button"
                     aria-label={project.creator.name}
-                    className="mx-auto mt-[-8px] flex justify-center rounded-full cursor-pointer"
+                    className="mt-[-8px] inline-flex justify-center rounded-full cursor-pointer"
                   >
                     <span className="w-12 h-12 lg:w-16 lg:h-16 bg-gray-300 rounded-full relative overflow-hidden flex justify-center items-center border-[#f8f4e1]">
                       <SmartImage

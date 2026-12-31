@@ -11,7 +11,7 @@
 
 @font-face {
   font-family: "Zain";
-  src: url("../assets/fonts/Zain-Bold.ttf") format("truetype");
+  src: url("../assets/fonts/Zain-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
